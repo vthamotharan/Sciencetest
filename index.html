@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Science Lab</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        /* Simple style for the heading gradient */
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(to right, #4F46E5, #06B6D4);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans antialiased text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto max-w-5xl px-6 py-6">
+            <h1 class="text-3xl md:text-4xl font-bold text-center">
+                <span class="text-gradient">Home Science Lab</span>
+            </h1>
+            <p class="text-center text-lg text-gray-600 mt-2">Big Discoveries with Everyday Stuff!</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto max-w-5xl px-6 py-12">
+
+        <!-- Introduction -->
+        <section class="text-center mb-12">
+            <h2 class="text-2xl font-semibold mb-4">Welcome, Curious Families!</h2>
+            <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+                You don't need a fancy laboratory to be a scientist. Your home is filled with amazing opportunities for discovery! This site is all about exploring science practices using materials you can find right in your kitchen, backyard, and playroom. Let's get curious and have some fun!
+            </p>
+        </section>
+
+        <!-- Activity Grid -->
+        <section>
+            <h3 class="text-2xl font-semibold mb-8 text-center">Featured Activities</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Activity 1: Oobleck -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div class="p-6 md:p-8">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3">1. Kitchen Chemistry: Oobleck!</h4>
+                        
+                        <div class="mb-5">
+                            <h5 class="font-semibold text-gray-700 mb-2">What You Need:</h5>
+                            <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                <li>1 cup of cornstarch</li>
+                                <li>About 1/2 cup of water</li>
+                                <li>A large bowl</li>
+                                <li>Food coloring (optional)</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-5">
+                            <h5 class="font-semibold text-gray-700 mb-2">What To Do:</h5>
+                            <ol class="list-decimal list-inside text-gray-600 space-y-1">
+                                <li>Pour the cornstarch into the bowl.</li>
+                                <li>If using food coloring, add a few drops to the water.</li>
+                                <li>Slowly add the water to the cornstarch, mixing with your hands.</li>
+                                <li>Keep adding water until the mixture is thick and hard to stir.</li>
+                                <li>Try punching it quickly (it feels solid!). Now, try to scoop it up and let it ooze through your fingers (it flows like a liquid!).</li>
+                            </ol>
+                        </div>
+
+                        <div>
+                            <h5 class="font-semibold text-gray-700 mb-2">The Science Behind It:</h5>
+                            <p class="text-gray-600">
+                                Oobleck is a <span class="font-medium">Non-Newtonian fluid</span>. This is a fancy way of saying it doesn't follow the normal rules! Its <span class="font-medium">viscosity</span> (how thick it is) changes with pressure. When you apply pressure (like punching), the cornstarch particles lock together, making it feel solid. When you move slowly, they have time to slide past each other, so it acts like a liquid.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Activity 2: DIY Lava Lamp -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div class="p-6 md:p-8">
+                        <h4 class="text-xl font-bold text-cyan-600 mb-3">2. Physics Fun: DIY Lava Lamp</h4>
+                        
+                        <div class="mb-5">
+                            <h5 class="font-semibold text-gray-700 mb-2">What You Need:</h5>
+                            <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                <li>A clear glass or plastic bottle (a water bottle works great)</li>
+                                <li>Vegetable oil (or any cooking oil)</li>
+                                <li>Water</li>
+                                <li>Food coloring</li>
+                                <li>An Alka-Seltzer tablet (or coarse salt)</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-5">
+                            <h5 class="font-semibold text-gray-700 mb-2">What To Do:</h5>
+                            <ol class="list-decimal list-inside text-gray-600 space-y-1">
+                                <li>Fill the bottle about 2/3 full with vegetable oil.</li>
+                                <li>Fill most of the rest of the bottle with water, leaving a little space at the top.</li>
+                                <li>Watch how the water sinks below the oil!</li>
+                                <li>Add 5-10 drops of food coloring. Notice it only colors the water.</li>
+                                <li>Break the Alka-Seltzer tablet into a few pieces and drop them in one at a time.</li>
+                                <li>Watch your lava lamp bubble!</li>
+                            </ol>
+                        </div>
+
+                        <div>
+                            <h5 class="font-semibold text-gray-700 mb-2">The Science Behind It:</h5>
+                            <p class="text-gray-600">
+                                This works because of two science principles: <span class="font-medium">density</span> and <span class="font-medium">polarity</span>. Oil is less dense than water, so it floats on top. Oil and water are also "immiscible" (they don't mix) because water molecules are polar and oil molecules are non-polar. The Alka-Seltzer tablet reacts with the water to create carbon dioxide gas bubbles. These bubbles carry blobs of colored water up through the oil. When the bubbles pop, the heavy water sinks back down.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Activity 3: "Waking" Raisins -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div class="p-6 md:p-8">
+                        <h4 class="text-xl font-bold text-emerald-600 mb-3">3. Living Science: "Waking" Raisins</h4>
+                        
+                        <div class="mb-5">
+                            <h5 class="font-semibold text-gray-700 mb-2">What You Need:</h5>
+                            <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                <li>A clear glass</li>
+                                <li>Clear, fizzy drink (like seltzer water or lemon-lime soda)</li>
+                                <li>A few raisins</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-5">
+                            <h5 class="font-semibold text-gray-700 mb-2">What To Do:</h5>
+                            <ol class="list-decimal list-inside text-gray-600 space-y-1">
+                                <li>Pour the fizzy drink into the glass.</li>
+                                <li>Drop 3-4 raisins into the glass.</li>
+                                <li>Watch them for a minute. You'll see them start to "wake up" and dance, sinking and floating!</li>
+                            </ol>
+                        </div>
+
+                        <div>
+                            <h5 class="font-semibold text-gray-700 mb-2">The Science Behind It:</h5>
+                            <p class="text-gray-600">
+                                This is all about <span class="font-medium">buoyancy</span> and <span class="font-medium">density</span>. At first, the raisins are denser than the liquid, so they sink. But the fizzy drink is full of dissolved carbon dioxide (CO2) gas. The tiny bubbles are attracted to the wrinkly surface of the raisins and stick to them. These bubbles act like tiny life preservers! When enough bubbles attach, the raisin becomes less dense than the water and floats to the top. At the surface, the bubbles pop, the gas escapes, and the raisin becomes heavy again, sinking to start the cycle over.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Activity 4: Toothpick Towers -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:shadow-xl hover:-translate-y-1">
+                    <div class="p-6 md:p-8">
+                        <h4 class="text-xl font-bold text-amber-600 mb-3">4. Engineering: Marshmallow Towers</h4>
+                        
+                        <div class="mb-5">
+                            <h5 class="font-semibold text-gray-700 mb-2">What You Need:</h5>
+                            <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                <li>Mini marshmallows (or gumdrops)</li>
+                                <li>Round toothpicks</li>
+                                <li>A flat surface (like a plate or baking sheet)</li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-5">
+                            <h5 class="font-semibold text-gray-700 mb-2">What To Do:</h5>
+                            <ol class="list-decimal list-inside text-gray-600 space-y-1">
+                                <li>Use the marshmallows as "connectors" and the toothpicks as "beams."</li>
+                                <li>Challenge your family: Who can build the tallest tower that stands on its own?</li>
+                                <li>Try making different shapes. What shape seems to be the strongest? (Hint: Try triangles!)</li>
+                                <li>Test your tower's strength. Can it hold a small object, like a toy car or an apple?</li>
+                            </ol>
+                        </div>
+
+                        <div>
+                            <h5 class="font-semibold text-gray-700 mb-2">The Science Behind It:</h5>
+                            <p class="text-gray-600">
+                                This is an <span class="font-medium">engineering</span> challenge! You're learning about <span class="font-medium">structural integrity</span>. You'll probably discover that triangles are the strongest shape. That's because they distribute weight and pressure evenly to all three sides. Squares and rectangles can be easily squished. Engineers use triangles all the time to build strong bridges, houses, and skyscrapers! This is also part of the <span class="font-medium">engineering design process</span>: you plan, build, test, and then improve your design.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 mt-16">
+        <div class="container mx-auto max-w-5xl px-6 py-8 text-center">
+            <p>&copy; 2025 Home Science Lab. Go get curious!</p>
+        </div>
+    </footer>
+
+</body>
+</html>
